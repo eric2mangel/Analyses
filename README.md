@@ -4,6 +4,24 @@ Ce dépôt regroupe mes études, benchmarks et expérimentations techniques auto
 
 ## 📁 Études disponibles
 
+### 🧭 [Choisir la bonne fonction en moins de 20 secondes : qui en est capable ?](./LLM-locaux_2026-routage-fonctions/benchmark_routage_fonctions.html)
+* **Date :** Décembre 2026
+* **Sujet :** Évaluation de la capacité de routage d'outils de 9 petits LLM locaux sous contrainte de temps (plafond de 20 s).
+* **Périmètre :** 30 questions réparties sur 6 domaines (dont 5 nécessitant une fonction parmi 6 disponibles et 25 appelant une réponse directe), testées 5 fois de suite à température 0 (soit **1 350 décisions de routage**).
+* **Axes d'analyse :** Score équilibré (outil trouvé vs réponse directe à raison), fausses alertes et fonctions inventées, stabilité sur 5 passages, temps de réponse (échelle logarithmique) et verdict de fiabilité.
+
+### 🛠️ [Un LLM sait-il quand utiliser un programme ?](./LLM-locaux-2026-avec-fonctions/)
+* **Date :** Novembre 2026
+* **Sujet :** Impact de l'ajout de fonctions Python dédiées sur les tâches déterministes (comptage de lettres, épellation inversée) pour 9 petits LLM locaux.
+* **Périmètre :** 5 questions pièges de comptage testées 5 fois de suite à température 0 avec un plafond de 20 s (soit **225 exécutions** comparées avec et sans outils).
+* **Axes d'analyse :** Gain de fiabilité quand l'outil est appelé, explosion des timeouts sur certains modèles, routage spontané et surcoût de latence.
+
+### 🎯 [Les LLM savent-ils évaluer leurs propres réponses ?](./LLM-locaux-2026-autoevaluation/)
+* **Date :** Novembre 2026
+* **Sujet :** Calibration et capacité d'autoévaluation de 9 petits LLM locaux via un score de confiance de 1 à 5.
+* **Périmètre :** 30 questions testées 5 fois de suite à température 0 (soit **1 350 réponses autoévaluées**).
+* **Axes d'analyse :** Corrélation entre confiance exprimée et justesse réelle, détection des erreurs et excès de confiance selon les modèles.
+
 ### 🏷️ [6 LLM locaux, 141 textes à classer : lesquels sont crédibles ?](./LLM-locaux-2026-classification/)
 * **Date :** Novembre 2026
 * **Sujet :** Benchmark de 6 LLM locaux face à des tâches variées de classification de textes en français.
